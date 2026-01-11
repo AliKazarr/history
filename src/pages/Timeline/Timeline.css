@@ -1,0 +1,94 @@
+.timeline-page {
+  padding: 150px 5% 100px;
+  background: #0a0a0c;
+  min-height: 100vh;
+}
+
+.timeline-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.timeline-header h1 {
+  font-family: "Cinzel", serif;
+  color: #f3e5ab;
+  font-size: 3rem;
+}
+
+.timeline-container {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Merkezi Dikey Çizgi */
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent, #c5a059, transparent);
+}
+
+.timeline-item {
+  width: 50%;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.timeline-item.left {
+  left: 0;
+  padding-right: 50px;
+  text-align: right;
+}
+
+.timeline-item.right {
+  left: 50%;
+  padding-left: 50px;
+}
+
+.timeline-content {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid rgba(197, 160, 89, 0.2);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: scale(1.03);
+  border-color: #c5a059;
+}
+
+.year-label {
+  display: block;
+  font-family: "Cinzel", serif;
+  color: #c5a059;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Çizgi üzerindeki parlayan noktalar */
+.timeline-dot {
+  position: absolute;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  background: #c5a059;
+  border-radius: 50%;
+  box-shadow: 0 0 15px #c5a059;
+  z-index: 5;
+}
+
+.left .timeline-dot {
+  right: -58px;
+  transform: translateY(-50%);
+}
+
+.right .timeline-dot {
+  left: -58px;
+  transform: translateY(-50%);
+}

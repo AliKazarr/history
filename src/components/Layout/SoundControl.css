@@ -1,0 +1,23 @@
+.sound-control {
+  cursor: pointer;
+  background: rgba(197, 160, 89, 0.1);
+  border: 1px solid rgba(197, 160, 89, 0.3);
+  padding: 8px 15px;
+  border-radius: 50px;
+  color: #c5a059;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.sound-control:hover {
+  background: rgba(197, 160, 89, 0.2);
+  box-shadow: 0 0 15px rgba(197, 160, 89, 0.2);
+}
+
+.sound-text {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}

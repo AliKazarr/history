@@ -1,0 +1,97 @@
+.emperors-page {
+  padding: 150px 5% 100px;
+  background: #0a0a0c;
+  min-height: 100vh;
+}
+
+.emperors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 50px auto;
+}
+
+.leader-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  padding: 50px 30px;
+  overflow: hidden;
+  transition: all 0.5s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 400px;
+}
+
+.leader-card:hover {
+  transform: translateY(-15px);
+  border-color: var(--accent);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* Arka plandaki şeffaf sembol */
+.bg-symbol {
+  position: absolute;
+  top: 10%;
+  right: -5%;
+  font-size: 12rem;
+  font-family: "Cinzel", serif;
+  color: var(--accent);
+  opacity: 0.08;
+  pointer-events: none;
+  transition: all 0.5s ease;
+}
+
+.leader-card:hover .bg-symbol {
+  opacity: 0.15;
+  transform: scale(1.1) rotate(-5deg);
+}
+
+.card-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.leader-title {
+  color: var(--accent);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.leader-card h2 {
+  font-family: "Cinzel", serif;
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.leader-card p {
+  color: #a0a0a0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.biography-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.biography-btn:hover {
+  background: #fff;
+  color: #000;
+}

@@ -1,0 +1,33 @@
+.empires-page {
+  padding: 150px 5% 100px; /* Navbar'ın altında kalmaması için üst boşluk */
+  min-height: 100vh;
+  background-color: #0a0a0c;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.page-header h2 {
+  font-family: "Cinzel", serif;
+  font-size: 3rem;
+  color: #f3e5ab;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+.divider {
+  width: 100px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #c5a059, transparent);
+  margin: 20px auto;
+}
+
+.empires-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}

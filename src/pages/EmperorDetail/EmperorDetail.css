@@ -1,0 +1,114 @@
+.detail-page {
+  min-height: 100vh;
+  padding: 150px 5% 100px;
+  background: #0a0a0c;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.detail-container {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-family: "Inter", sans-serif;
+  cursor: pointer;
+  margin-bottom: 40px;
+  font-weight: 600;
+  transition: transform 0.3s;
+}
+
+.back-btn:hover {
+  transform: translateX(-5px);
+}
+
+.detail-header h1 {
+  font-family: "Cinzel", serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.detail-subtitle {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-weight: 700;
+  display: block;
+}
+
+.detail-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+  margin-top: 60px;
+  line-height: 1.8;
+}
+
+.bio-section h3 {
+  font-family: "Cinzel", serif;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+.stats-box {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  height: fit-content;
+}
+
+.stat-item {
+  margin-bottom: 20px;
+}
+
+.stat-item span {
+  display: block;
+  font-size: 0.8rem;
+  color: #888;
+  text-transform: uppercase;
+}
+
+.stat-item strong {
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+.bg-glow {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 500px;
+  height: 500px;
+  background: var(--accent);
+  filter: blur(150px);
+  opacity: 0.1;
+  pointer-events: none;
+}
+.leaflet-map-container {
+  margin-top: 30px;
+  border: 1px solid rgba(197, 160, 89, 0.3);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+/* Leaflet'in gri arka planını siyah yapalım */
+.leaflet-container {
+  background: #0a0a0c !important;
+}
+
+/* Harita üzerindeki zoom butonlarını özelleştirelim */
+.leaflet-bar a {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+  color: #c5a059 !important;
+  border: 1px solid rgba(197, 160, 89, 0.2) !important;
+}

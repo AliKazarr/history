@@ -1,0 +1,76 @@
+.empire-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 40px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Hover durumunda kenarlık rengi imparatorluğun rengine döner */
+.empire-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--empire-color);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(var(--empire-color-rgb), 0.2);
+}
+
+/* Kartın içindeki "Glow" (Parlama) Efekti */
+.empire-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at top right,
+    rgba(255, 255, 255, 0.05),
+    transparent
+  );
+  pointer-events: none;
+}
+
+.empire-card h3 {
+  font-family: "Cinzel", serif;
+  font-size: 1.8rem;
+  color: #fff;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.empire-card:hover h3 {
+  color: var(--empire-color);
+}
+
+.era-tag {
+  font-size: 0.8rem;
+  color: #a0a0a0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 10px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.card-footer {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #c5a059;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.4s ease;
+}
+
+.empire-card:hover .card-footer {
+  opacity: 1;
+  transform: translateX(0);
+}
